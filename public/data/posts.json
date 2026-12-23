@@ -1,0 +1,7 @@
+[
+{"id":"contoh-sertifikat","section":"sertifikat","title":"Contoh sertifikat","date":"2026-01-10","meta":"Nama penerbit","summary":"Ganti dengan sertifikat aslimu.","body":"Ceritakan apa yang kamu pelajari.","image":""},
+{"id":"contoh-skill","section":"skills","title":"JavaScript","date":"2026-01-10","meta":"Menengah","summary":"Contoh skill.","body":"- React\n- Vite","image":""},
+{"id":"contoh-experience","section":"experience","title":"Contoh pengalaman","date":"2026-01-10","meta":"Posisi di Perusahaan","summary":"Contoh pengalaman kerja.","body":"Tuliskan tanggung jawab dan hasilmu.","image":""},
+{"id":"contoh-organisasi","section":"organisasi","title":"Contoh organisasi","date":"2026-01-10","meta":"Anggota","summary":"Contoh kegiatan.","body":"Ceritakan peranmu.","image":""},
+{"id":"halo-dunia","section":"artikel","title":"Halo dunia","date":"2026-01-10","meta":"Catatan","summary":"Artikel pertama di blog ini.","body":"## Mulai\nIni contoh artikel dengan **huruf tebal** dan daftar:\n\n- Satu\n- Dua","image":""}
+]
